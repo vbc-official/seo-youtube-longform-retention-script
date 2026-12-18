@@ -1,0 +1,17 @@
+{
+  "name": "seo-youtube-longform-retention-script",
+  "displayName": "Structuring Long-Form YouTube Scripts for High Audience Retention (Cấu trúc kịch bản YouTube dài tối ưu tỷ lệ giữ chân khán giả)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-youtube-longform-retention-script",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structuring Long-Form YouTube Scripts for High Audience Retention | Cấu trúc kịch bản YouTube dài tối ưu tỷ lệ giữ chân khán giả - Thiết kế kịch bản video YouTube 6-20 phút tối ưu tỷ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-youtube-longform-retention-script (Cấu trúc kịch bản YouTube dài tối ưu tỷ lệ giữ chân khán giả) to my current task",
+    "Validate inputs and checklist for seo-youtube-longform-retention-script"
+  ]
+}
